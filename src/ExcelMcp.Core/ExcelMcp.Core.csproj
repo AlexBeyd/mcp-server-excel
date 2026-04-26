@@ -59,16 +59,13 @@
 
   <ItemGroup>
     <!-- Include README and LICENSE in package -->
-    <None Include="README.md" Pack="true" PackagePath="\" />
     <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
   </ItemGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\ExcelMcp.ComInterop\ExcelMcp.ComInterop.csproj" />
     <!-- Source generator for ServiceRegistry -->
-    <ProjectReference Include="..\ExcelMcp.Generators\ExcelMcp.Generators.csproj"
-                      OutputItemType="Analyzer"
-                      ReferenceOutputAssembly="false" />
+    <ProjectReference Include="..\ExcelMcp.Generators\ExcelMcp.Generators.csproj" OutputItemType="Analyzer" ReferenceOutputAssembly="false" />
   </ItemGroup>
 
   <!-- Emit generated source files for inspection -->
